@@ -23,7 +23,49 @@ My goal is not just to learn syntax, but to understand how to think, design and 
 | Error handling | 🟡 In progress |
 | Testing and debugging | 🟢 Practiced |
 | Refactoring and DRY principles | 🟢 Practiced |
-| Mini projects | 🟡 In progress |
+| Mini projects | 🟡 In progress | progress |
+
+## 🧪 Practical exercises
+
+### 01 — Business Logic
+
+#### Package Status
+
+A practical exercise inspired by a real business need at EM Dance Academy: determining the status of a class package based on the number of remaining classes.
+
+**Concepts applied:**
+
+- Functions and return values
+- Conditional logic
+- Comparison operators
+- Type hints
+- Basic input validation
+- Separation of business logic and execution
+
+**Expected behavior:**
+
+| Remaining classes | Status |
+| --- | --- |
+| More than 2 | Active |
+| 1 or 2 | Running low |
+| 0 | Completed |
+| Negative value | Invalid value |
+
+**Source code:** [package_status.py](./01_business_logic/package_status.py)
+
+**Run the exercise:**
+
+```bash
+python 01_business_logic/package_status.py
+```
+
+**Future improvements:**
+
+- [ ] Extended input validation
+- [ ] Unit testing
+- [ ] Integration with package expiration logic
+
+---
 
 ## My approach
 
