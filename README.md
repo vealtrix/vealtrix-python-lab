@@ -61,9 +61,32 @@ python 01_business_logic/package_status.py
 
 **Future improvements:**
 
+**Unit testing:**
+
+Implemented automated tests using Python's built-in unittest framework.
+
+- Active package
+- Low remaining classes
+- Completed package
+- Invalid negative values
+
+**Test file:** [test_package_status.py](./01_business_logic/test_package_status.py)
+
+**Run the tests:**
+
+```bash
+python -m unittest discover -s 01_business_logic -v
+```
+
+**Testing status:** Implemented — execution pending.
+
+**Future improvements:**
+
 - [ ] Extended input validation
-- [ ] Unit testing
+- [x] Unit testing implementation
+- [ ] Test execution and verification
 - [ ] Integration with package expiration logic
+
 
 ---
 
